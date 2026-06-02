@@ -1,17 +1,17 @@
-# 📺 YouTube Transcripts Extractor
+# YouTube Transcripts Extractor
 
 A Python utility tool for extracting and processing transcripts from YouTube videos with support for multiple languages and formats.
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Library](https://img.shields.io/badge/Library-youtube--transcript--api-green.svg)](https://pypi.org/project/youtube-transcript-api/)
 
-> **Project Status**: ✅ Complete | **Development Time**: 1 week | **Type**: Utility Tool
+> **Project Status**: Complete | **Development Time**: 1 week | **Type**: Utility Tool
 
-## 🎯 Project Overview
+## Project Overview
 
 This tool automates the extraction of transcripts from YouTube videos, making it easy to obtain readable text content for analysis, research, or accessibility purposes. It handles various transcript formats and provides clean output options.
 
-## ✨ Features
+## Features
 
 - **Multi-language Support**: Extract transcripts in available languages
 - **Batch Processing**: Process multiple videos at once
@@ -20,7 +20,7 @@ This tool automates the extraction of transcripts from YouTube videos, making it
 - **Clean Text Output**: Removes timestamps and formatting for readable text
 - **URL Validation**: Validates YouTube URLs before processing
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 ```bash
@@ -40,7 +40,7 @@ print(transcript)
 transcript_with_time = extract_transcript(url, include_timestamps=True)
 ```
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 ### Core Components
 - **URL Parser**: Extracts video IDs from YouTube URLs
@@ -53,7 +53,7 @@ transcript_with_time = extract_transcript(url, include_timestamps=True)
 - `yt-dlp`: Video metadata and URL handling
 - `re`: Pattern matching for URL validation
 
-## 📊 Use Cases
+## Use Cases
 
 - **Content Analysis**: Extract text for research or analysis
 - **Accessibility**: Create readable transcripts for hearing-impaired users
@@ -61,7 +61,7 @@ transcript_with_time = extract_transcript(url, include_timestamps=True)
 - **SEO**: Extract video content for search optimization
 - **Documentation**: Archive video content in text format
 
-## 🔍 Error Handling
+## Error Handling
 
 The tool gracefully handles:
 - Videos without available transcripts
@@ -70,7 +70,7 @@ The tool gracefully handles:
 - API rate limiting
 - Network connectivity issues
 
-## 🎯 Technical Skills Demonstrated
+## Technical Skills Demonstrated
 
 - **API Integration**: Working with third-party APIs
 - **Error Handling**: Robust exception management
